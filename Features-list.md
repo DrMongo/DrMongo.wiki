@@ -35,10 +35,13 @@ Instead of {_id: 'iAm47rzeESeoP6AgH'}, just type / paste the _id of the document
 
 ## Document manipulation
 
-## Duplicate documents
-## Delete documents (double-click)
-## Edit documents
+### Duplicate documents
+### Delete documents (double-click)
+### Edit documents
 
+
+## Database Dashboard
+Shows a list of all collections in database with basic information, such as documents count, size, indexes, etc.
 
 Future features
 - human-friendly date/time support
