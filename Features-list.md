@@ -1,10 +1,17 @@
 # List of best DR. Mongo features
 
+## General
+
+### 9 color themes for databases
+Pick a color for each database to prevent accidental changes on production database instead of the local one.
+
 ## 2-in-1: Table & tree view combined
 We have combined the classic table view of relational databases with the tree view of non-relational databases. 
 
 ### Pinned colums
-Pin the most important attributes of your documents to be seen as columns
+Pin the most important attributes of your documents to be seen as columns.
+
+### CTRL (CMD) + click on document to expand it completely (all sub-attributes)
 
 ## Searching
 
@@ -25,6 +32,13 @@ Instead of {_id: 'iAm47rzeESeoP6AgH'}, just type / paste the _id of the document
 
 ### Save your current views (selections) and name them for each collection separately
 
-Notes
-- cmd + click = open doc completely
-- 
+## Document manipulation
+
+## Duplicate documents
+## Delete documents (double-click)
+## Edit documents
+
+
+Future features
+- human-friendly date/time support
+- desktop application
