@@ -31,6 +31,7 @@ Instead of {_id: 'iAm47rzeESeoP6AgH'}, just type / paste the _id of the document
 ### Use browser's build in "Back" and "Forward" history to see previous views / selectors
 
 ### Save your current views (selections) and name them for each collection separately
+### Saved views can be accessed through top navigation using a 3-level pop-out submenu
 
 ## Document manipulation
 
